@@ -1,0 +1,28 @@
+# COMMANDES GIT SIMPLIFIÉES - UNIFY
+
+## 1. TRAVAILLER SUR PRE-PROD (Développement)
+# Préparer les fichiers
+git add .
+
+# Enregistrer les modifications
+git commit -m "Mon message ici"
+
+# Envoyer sur GitHub
+git push origin pre-prod
+
+## 2. METTRE À JOUR LE MAIN (Production)
+# Basculer sur la branche main
+git checkout main
+
+# Récupérer les changements de pre-prod
+git merge pre-prod
+
+# Envoyer sur GitHub
+git push origin main
+
+# Revenir sur pre-prod pour continuer à travailler
+git checkout pre-prod
+
+## 3. EN CAS DE BLOCAGE (Premier envoi uniquement)
+# Si GitHub refuse l'envoi la toute première fois :
+git push -f origin pre-prod
